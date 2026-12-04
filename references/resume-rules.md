@@ -76,6 +76,8 @@ A hiring manager skimming the left edge looks for company names and titles first
 ## Selection and tailoring
 
 - Pull from the profile only what serves this JD. Older or unrelated roles get compressed, not deleted (gaps raise questions).
+- Don't put every JD technology into Experience. Must-haves get a bullet that proves them. Nice-to-haves go in a bullet only where they were central to the work; otherwise they sit on the `Stack:` line, in Skills, or nowhere. A resume whose bullets repeat the JD's tool list item by item reads as written to the posting, not by the engineer.
+- Keep a strong bullet that doesn't map to the JD when it shows something a hiring manager for this role would value: a hard problem solved, a large result, judgment, range, or the level the role needs. Keep at most one or two per role, and only if the bullet is already well written. Cut it before cutting a bullet that proves a must-have.
 - Mirror the JD's problem: if they're scaling from 10 to 50 engineers, lead with the time you did that.
 - Keep the title true. If an internal title was unusual ("Member of Technical Staff"), the standard equivalent can follow in parentheses only if accurate: "Member of Technical Staff (Staff Engineer level)". The one exception is a lower title the user chooses when applying below their level (see levels.md "Matching the JD's level").
 
