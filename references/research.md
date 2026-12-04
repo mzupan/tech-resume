@@ -26,6 +26,10 @@ Flags: [V] vendor-documented, [S] survey or study with a stated sample, [A] prac
 - Engineering manager resumes lead with scope, then team outcomes. [A] https://www.techinterview.org/post/3233474624/engineering-manager-resume/
 - Teal admits its AI "sometimes generates numbers that aren't accurate." [V] https://tealhq.helpscoutdocs.com/article/60-using-ai-achievements
 - Brag document prompts (Julia Evans). [A] https://jvns.ca/blog/brag-documents/
+- Leveling tracks scope, ambiguity, and cross-team influence more than years; at L5 you execute scope your manager defines, at L6 you create it. Level maps across companies are approximate and conflict between sources. [W] https://spacecomplexity.ai/blog/software-engineer-career-levels https://www.levels.fyi/blog/amazon-leveling-progress.html
+- Public ladders define levels by how far influence reaches: Dropbox IC1-IC7, CircleCI E1-E6 (execute within task/team, then scale across teams and org), GitLab Associate to Principal. [A] https://swyx.io/career-ladders https://progression.fyi https://handbook.gitlab.com/job-families/engineering/development/management/principal-engineer/
+- Staff archetypes: Tech Lead, Architect, Solver, Right Hand. [A] https://staffeng.com/guides/staff-archetypes/
+- Applying below your level: hiring managers worry about cost and flight risk; state the reason for the step down plainly and let the resume show the hands-on work. Advice to hide a title comes from forum anecdotes and carries misrepresentation risk. [A] https://www.hays.com.au/career-advice/job-hunting/how-to-apply-for-a-role-you-are-overqualified-for https://stackoverflow.blog/2017/01/25/get-job-youre-overqualified/
 
 ## AI tells and attitudes
 - Use of at least one of spearheaded/leveraged/orchestrated/honed/streamlined rose from 32% of resumes (2023) to 52% (2025); em dashes rose from 0.1% (2024) to 2.7% (2026); bullets cluster at a uniform 14-18 words. The costliest tell is polished claims with no tools or numbers. [V, directional] https://simplify.jobs/blog/can-recruiters-tell-if-ai-wrote-your-resume
