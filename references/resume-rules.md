@@ -77,7 +77,7 @@ A hiring manager skimming the left edge looks for company names and titles first
 
 - Pull from the profile only what serves this JD. Older or unrelated roles get compressed, not deleted (gaps raise questions).
 - Mirror the JD's problem: if they're scaling from 10 to 50 engineers, lead with the time you did that.
-- Keep the title true. If an internal title was unusual ("Member of Technical Staff"), the standard equivalent can follow in parentheses only if accurate: "Member of Technical Staff (Staff Engineer level)".
+- Keep the title true. If an internal title was unusual ("Member of Technical Staff"), the standard equivalent can follow in parentheses only if accurate: "Member of Technical Staff (Staff Engineer level)". The one exception is a lower title the user chooses when applying below their level (see levels.md "Matching the JD's level").
 
 ## Red flags hiring managers cite
 
