@@ -192,6 +192,8 @@ def term_re(t: str) -> re.Pattern:
     t = t.strip()
     pre = r"(?<![A-Za-z0-9])" if t[0].isalnum() else ""
     post = r"(?:s|es)?(?![A-Za-z0-9])" if t[-1].isalnum() else ""  # allow plurals
+    if t.lower() == "c":
+        post = r"(?![A-Za-z0-9+#])"  # C++ and C# are separate skills.
     return re.compile(pre + re.escape(t) + post, re.I)
 
 
